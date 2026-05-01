@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101318">
+    <title>La Esquina del Sabor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <button id="toggleSidebar" class="sidebar-toggle">&#9776;</button>
+    <div class="overlay" id="overlay"></div>
+    <nav class="sidebar" id="sidebar">
+        <p class="sidebar-label">Menú rápido</p>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#articulos">Comida Rápida</a></li>
+            <li><a href="#galeria">Bebidas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+    <div class="main-content">
+        <header class="hero" id="inicio">
+            <div class="hero-copy">
+                <span class="eyebrow">Sabor intenso, diseño que abre el apetito</span>
+                <h1>Pizza, hamburguesas y bebidas con una presencia que se nota desde lejos.</h1>
+                <p>Una propuesta visual más elegante y más antojadiza: ingredientes frescos, porciones generosas y una atmósfera hecha para quedarse con ganas de otro bocado.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#articulos">Ver menú</a>
+                    <a class="btn btn-secondary" href="#contacto">Pedir ahora</a>
+                </div>
+                <div class="hero-stats">
+                    <div>
+                        <strong>100%</strong>
+                        <span>casero</span>
+                    </div>
+                    <div>
+                        <strong>7</strong>
+                        <span>favoritos</span>
+                    </div>
+                    <div>
+                        <strong>24/7</strong>
+                        <span>antojos</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card hero-card-primary">
+                    <img src="img/chef.jpg" alt="Chef de la casa presentando el concepto del restaurante">
+                </div>
+                <div class="hero-card hero-card-floating">
+                    <span>Especialidad del día</span>
+                    <strong>Pizza Supreme</strong>
+                    <p>Queso fundido, borde crujiente y toppings generosos.</p>
+                </div>
+            </div>
+        </header>
+
+        <section class="section-block section-intro">
+            <div class="section-heading">
+                <span class="eyebrow">Selección de la casa</span>
+                <h2>Comida rápida con carácter y buena pinta</h2>
+                <p>Platos pensados para verse irresistibles, sentirse abundantes y combinar sabores con equilibrio.</p>
+            </div>
+        </section>
+
+        <section id="articulos" class="menu-grid">
+            <article class="menu-card">
+                <img src="img/pizza.png" alt="Pizza artesanal con queso derretido">
+                <div class="menu-card-body">
+                    <span class="tag">Más pedida</span>
+                    <h3>Pizza Suprema</h3>
+                    <p>Masa aireada, salsa intensa y una capa de queso que remata cada bocado.</p>
+                    <div class="menu-card-footer">
+                        <strong>$8.99</strong>
+                        <span>Crujiente</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="menu-card">
+                <img src="img/hamburguesa.png" alt="Hamburguesa jugosa con acompañamiento">
+                <div class="menu-card-body">
+                    <span class="tag">Clásico</span>
+                    <h3>Hamburguesa Doble</h3>
+                    <p>Pan tostado, carne jugosa y una composición contundente con mucha presencia.</p>
+                    <div class="menu-card-footer">
+                        <strong>$7.49</strong>
+                        <span>Intensa</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="menu-card">
+                <img src="img/hotdog.png" alt="Hot dog con salsas y toppings">
+                <div class="menu-card-body">
+                    <span class="tag">Rápido</span>
+                    <h3>Hot Dog Deluxe</h3>
+                    <p>Una opción ágil, sabrosa y con un toque callejero para comer sin complicaciones.</p>
+                    <div class="menu-card-footer">
+                        <strong>$4.90</strong>
+                        <span>Ligero</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="menu-card">
+                <img src="img/lazaña.png" alt="Lasaña gratinada recién servida">
+                <div class="menu-card-body">
+                    <span class="tag">Reconfortante</span>
+                    <h3>Lasaña Gratinada</h3>
+                    <p>Capas generosas, salsa suave y un acabado dorado que invita a repetir.</p>
+                    <div class="menu-card-footer">
+                        <strong>$9.20</strong>
+                        <span>Hogareña</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="menu-card">
+                <img src="img/espaguetis.png" alt="Espaguetis servidos con salsa">
+                <div class="menu-card-body">
+                    <span class="tag">Italiano</span>
+                    <h3>Espaguetis al Punto</h3>
+                    <p>Textura perfecta y salsa cremosa para una comida que entra suave y deja huella.</p>
+                    <div class="menu-card-footer">
+                        <strong>$6.80</strong>
+                        <span>Balanceado</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="menu-card">
+                <img src="img/pure.png" alt="Puré cremoso acompañado de plato principal">
+                <div class="menu-card-body">
+                    <span class="tag">Suave</span>
+                    <h3>Puré Cremoso</h3>
+                    <p>El acompañamiento ideal para completar el plato con una textura aterciopelada.</p>
+                    <div class="menu-card-footer">
+                        <strong>$3.50</strong>
+                        <span>Delicado</span>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section id="galeria" class="section-block gallery-section">
+            <div class="section-heading">
+                <span class="eyebrow">Bebidas y brindis</span>
+                <h2>El cierre perfecto para el antojo</h2>
+                <p>Opciones frías y directas para rematar el menú con un final limpio, fresco y bien resuelto.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <article class="drink-card">
+                    <img src="img/bebida.png" alt="Bebida refrescante servida en vaso">
+                    <div>
+                        <h3>Bebida Refrescante</h3>
+                        <p>Fresca, ligera y lista para acompañar cualquier combo.</p>
+                    </div>
+                </article>
+
+                <article class="drink-card">
+                    <img src="img/cerveza.png" alt="Cerveza servida y lista para brindar">
+                    <div>
+                        <h3>Cerveza Fría</h3>
+                        <p>La compañera clásica para un almuerzo o cena con más carácter.</p>
+                    </div>
+                </article>
+
+                <article class="drink-card">
+                    <img src="img/trago.png" alt="Trago elegante con presentación nocturna">
+                    <div>
+                        <h3>Trago de la Casa</h3>
+                        <p>Un cierre con presencia, pensado para elevar la experiencia.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <footer id="contacto" class="site-footer">
+            <div>
+                <h2>La Esquina del Sabor</h2>
+                <p>Comida rápida con presencia, detalles cuidados y una identidad visual con más personalidad.</p>
+            </div>
+
+            <div>
+                <h3>Redes Sociales</h3>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">TikTok</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Contacto</h3>
+                <p>hola@laesquinadelsabor.com</p>
+                <p>Pedidos: +57 300 000 0000</p>
+            </div>
+        </footer>
+    </div>
+    <script src="sidebar.js"></script>
+</body>
+</html>

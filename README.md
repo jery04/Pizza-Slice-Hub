@@ -90,22 +90,15 @@ Modify these variables in `index.css` to change the theme.
 
 A small selection to whet the appetite:
 
-<div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; margin:1rem 0;">
-   <figure style="margin:0; text-align:center;">
-      <img src="public/img/readme1.png" alt="readme1" style="width:320px; border-radius:8px;">
-      <figcaption style="font-size:0.9rem; color:#666; margin-top:0.4rem;">Un vistazo rápido</figcaption>
-   </figure>
-   <figure style="margin:0; text-align:center;">
-      <img src="public/img/readme2.png" alt="readme2" style="width:320px; border-radius:8px;">
-      <figcaption style="font-size:0.9rem; color:#666; margin-top:0.4rem;">Detalle del menú</figcaption>
-   </figure>
-   <figure style="margin:0; text-align:center;">
-      <img src="public/img/readme3.png" alt="readme3" style="width:320px; border-radius:8px;">
-      <figcaption style="font-size:0.9rem; color:#666; margin-top:0.4rem;">Ambiente</figcaption>
-   </figure>
-</div>
+![readme1](public/img/readme1.png)  
+*Un vistazo rápido*
 
-<div style="text-align: center; margin-top: 2rem;">
-   <hr>
-   <p><strong>Enjoy this website! 🎉</strong></p>
-</div>
+![readme2](public/img/readme2.png)  
+*Detalle del menú*
+
+![readme3](public/img/readme3.png)  
+*Ambiente*
+
+---
+
+**Enjoy this website! 🎉**

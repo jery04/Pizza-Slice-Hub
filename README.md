@@ -101,4 +101,6 @@ A small selection to whet the appetite:
 
 ---
 
-**Enjoy this website! 🎉**
+<div style="text-align: center; margin-top: 2rem;">
+   <p><strong>Enjoy this website! 🎉</strong></p>
+</div>

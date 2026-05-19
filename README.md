@@ -1,5 +1,7 @@
 # The Flavor Corner 🍕
 
+<img src="public/img/readme4.png" alt="readme4" style="border-radius:12px;">
+
 A modern, visually refined pizzeria website crafted with **React**, featuring smooth interactions, clean UI components, and a fully responsive layout. It showcases the menu, highlights signature dishes, and delivers an elegant browsing experience optimized for performance and clarity.
 
 ## 🎨 Features
